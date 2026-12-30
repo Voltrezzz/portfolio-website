@@ -6,7 +6,7 @@ Use Node 24 and npm. Run `npm ci`, then `npm run dev`. Run `npm run build` for T
 
 - Edit education, activities, profile links and journal entries in `src/data/profile.ts`. Empty email and résumé fields and the empty article list hide those features. Supply a bare email address and a résumé URL. For a verified certificate, set the activity’s certificate field to a unique, embeddable URL such as `./certificates/event.pdf` in public assets.
 - Add skills in `src/data/skills.ts` and project records in `src/data/projects.ts`. Use URL-safe project IDs. Place each screenshot at `public/<id>.webp` (1440 × 950 by default). Link directly to a study with `#study/<id>`.
-- FloorCast uses a frame of its repository’s docs/rush.gif. CineMind shows the frontend’s local dev:demo catalog. The game image shows a terminal transcript captured from the C++14 CLI in src/. Refresh these assets from the respective repositories when UI or functionality changes.
+- FloorCast uses a frame of its repository’s docs/rush.gif. CineMind shows search and discovery from the local `dev:demo` catalog at commit `d78c6e3`. Minus One shows a three-round transcript from the C++14 CLI at commit `4e97653`, with opponent seed 42. Refresh these assets from the respective repositories when UI or functionality changes.
 - Design tokens and responsive rules live in `src/style.css`. The hero uses transparent WebP portraits at 1122 × 1402 and 656 × 820 in `public/portrait.webp` and `public/portrait-small.webp`. Keep their aspect ratio and the breakpoint in `src/Hero.tsx` and `index.html` in sync. Update the 1200 × 630 social image in `public/share.jpg` and metadata in `index.html` if branding changes.
 
 ## GitHub Pages

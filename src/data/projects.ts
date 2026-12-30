@@ -53,7 +53,7 @@ export const projects: Project[] = [
     description:
       "A genre filter can leave hundreds of choices. CineMind ranks related films and shows the genres and plot terms behind each match.",
     stack: ["React", "TypeScript", "Python", "FastAPI", "SQLite"],
-    alt: "CineMind discovery screen showing Blue Hour from the fictional local demo catalog",
+    alt: "CineMind discovery page with semantic search, filters and six films from the fictional demo catalog",
     repo: "https://github.com/Voltrezzz/Cinemind",
     demo: "https://voltrezzz.github.io/Cinemind/",
     study: [
@@ -83,7 +83,7 @@ export const projects: Project[] = [
     description:
       "Both players reveal two gestures, then withdraw one. The challenge is keeping each choice private until both sides commit.",
     stack: ["C++14", "CMake", "CTest"],
-    alt: "Two rounds of the single-player terminal prototype with gestures and score updates",
+    alt: "Three rounds of the single-player terminal game showing gesture selection, withdrawals and score updates",
     repo: "https://github.com/Voltrezzz/rps-minus-one",
     study: [
       [
