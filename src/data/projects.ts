@@ -6,6 +6,8 @@ type Project = {
   description: string;
   stack: string[];
   alt: string;
+  imageWidth: number;
+  imageHeight: number;
   repo: string;
   demo?: string;
   study: [string, string][];
@@ -20,6 +22,8 @@ export const projects: Project[] = [
       "An idle elevator can finish a trip far from the next rush of passengers. FloorCast replays the same calls with two parking policies so you can compare passenger waits against empty travel.",
     stack: ["Python", "SimPy", "TypeScript", "Three.js"],
     alt: "Evening rush replay showing last-floor and predictive parking side by side",
+    imageWidth: 960,
+    imageHeight: 762,
     repo: "https://github.com/Voltrezzz/FloorCast",
     demo: "https://voltrezzz.github.io/FloorCast/",
     study: [
@@ -54,6 +58,8 @@ export const projects: Project[] = [
       "A genre filter can leave hundreds of choices. CineMind ranks related films and shows the genres and plot terms behind each match.",
     stack: ["React", "TypeScript", "Python", "FastAPI", "SQLite"],
     alt: "CineMind’s live Discover page featuring The Dark Knight and movie search",
+    imageWidth: 1173,
+    imageHeight: 894,
     repo: "https://github.com/Voltrezzz/Cinemind",
     demo: "https://voltrezzz.github.io/Cinemind/",
     study: [
@@ -84,6 +90,8 @@ export const projects: Project[] = [
       "Both players reveal two gestures, then withdraw one. The challenge is keeping each choice private until both sides commit.",
     stack: ["C++14", "CMake", "CTest"],
     alt: "Three rounds of the single-player terminal game showing gesture selection, withdrawals and score updates",
+    imageWidth: 1440,
+    imageHeight: 950,
     repo: "https://github.com/Voltrezzz/rps-minus-one",
     study: [
       [

@@ -387,6 +387,10 @@ p,
 .project-layout {
   grid-template-columns: 53fr 40fr;
 }
+.project-layout:has(:focus-visible) > :is(.shot, .project-copy) {
+  opacity: 1 !important;
+  transform: none !important;
+}
 .project:nth-of-type(even) .project-layout {
   grid-template-columns: 40fr 53fr;
 }
