@@ -9,6 +9,8 @@
   "type": "module",
   "dependencies": {
     "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource/anton": "^6.0.1",
+    "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@tailwindcss/vite": "^4.3.5",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",

@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Reveal } from "./Reveal";
 import { skills } from "./data/skills";
 export function Skills() {
   const [active, setActive] = useState(0);
@@ -6,7 +7,7 @@ export function Skills() {
   return (
     <section id="skills" className="wrap block-section">
       <h2>Skills</h2>
-      <div className="split">
+      <Reveal className="split">
         <div>
           {skills.map(({ name, items }, i) => (
             <button
@@ -24,7 +25,7 @@ export function Skills() {
           ))}
         </div>
         <div aria-hidden className="orbit">
-          <b>{group.focus}</b>
+          <b key={group.name}>{group.focus}</b>
           {group.items.map((item, i) => {
             const angle = (i * 2 * Math.PI) / group.items.length - Math.PI / 2;
             return (
@@ -36,7 +37,7 @@ export function Skills() {
             );
           })}
         </div>
-      </div>
+      </Reveal>
     </section>
   );
 }

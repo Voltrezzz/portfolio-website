@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+import { useLayoutEffect, useRef } from "react";
 import { X } from "lucide-react";
 import { projects } from "./data/projects";
 import { activities } from "./data/profile";
@@ -12,7 +12,7 @@ export default function Dialog({
   const ref = useRef<HTMLDialogElement>(null);
   const project = projects.find((p) => p.id === id);
   const award = activities.find((a) => a.certificate === id);
-  useEffect(() => {
+  useLayoutEffect(() => {
     const dialog = ref.current!;
     dialog.showModal();
     return () => dialog.close();

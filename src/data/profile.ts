@@ -1,6 +1,7 @@
 export const profile = {
   name: "Srinaath Chakravarthi G",
   role: "Software Engineering Student",
+  tagline: "Building intelligent software for real-world problems.",
   github: "https://github.com/Voltrezzz",
   linkedin: "https://www.linkedin.com/in/srinaath-chakravarthi-g-674755386",
   email: "",
@@ -8,8 +9,10 @@ export const profile = {
   college: "S.A. Engineering College",
   degree: "Bachelor of Engineering — Computer Science and Engineering",
   years: "2025–2029",
+  intro:
+    "I’m a second-year Computer Science and Engineering student at S.A. Engineering College.",
   about:
-    "I’m a second-year Computer Science and Engineering student at S.A. Engineering College. I practice problem-solving in C++ and build independent projects to explore full-stack development and applied machine learning. I’m especially interested in practical software systems where I can test a decision, like where to park an idle elevator, against a simpler alternative.",
+    "I practice problem-solving in C++ and build independent projects to explore full-stack development and applied machine learning. With FloorCast, I wanted to answer a practical question. When the morning rush starts, where should an empty elevator wait?",
 };
 export const activities: {
   title: string;
