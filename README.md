@@ -2,7 +2,7 @@
 
 I’m Srinaath, a Computer Science and Engineering student at S.A. Engineering College. This is where I share the projects I build outside class and what I learn along the way.
 
-[Visit my portfolio](https://voltrezzz.github.io/portfolio-websute/)
+[Visit my portfolio](https://voltrezzz.github.io/portfolio-website/)
 
 ## What I’ve been working on
 
