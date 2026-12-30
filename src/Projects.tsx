@@ -45,7 +45,7 @@ export function Projects() {
                 width={p.imageWidth}
                 height={p.imageHeight}
                 loading="lazy"
-                src={p.id + ".webp"}
+                src={p.image}
                 alt={p.alt}
               />
             </m.a>

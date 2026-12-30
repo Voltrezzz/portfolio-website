@@ -35,7 +35,12 @@ export default function Dialog({
         {project && (
           <>
             <p>{project.description}</p>
-            <img src={id + ".webp"} alt={project.alt} />
+            <img
+              src={project.image}
+              alt={project.alt}
+              width={project.imageWidth}
+              height={project.imageHeight}
+            />
             {project.study.map(([title, text]) => (
               <div key={title}>
                 <h3>{title}</h3>
