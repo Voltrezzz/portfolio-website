@@ -189,7 +189,14 @@ nav a:hover {
     linear-gradient(to right, transparent, black 11%, black 89%, transparent);
   mask-composite: intersect;
   filter: grayscale(1) brightness(0.9) contrast(1.07);
-  animation: portrait-in 1s var(--ease) both;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .portrait img {
+    opacity: 0.25;
+  }
+  .portrait img.portrait-loaded {
+    animation: portrait-in 1.05s cubic-bezier(0.2, 0.65, 0.3, 1) both;
+  }
 }
 .hero-copy {
   position: relative;
@@ -300,7 +307,12 @@ h1 em {
 }
 @keyframes portrait-in {
   from {
-    transform: scale(1.025);
+    opacity: 0.25;
+    transform: translateY(16px) scale(1.055);
+  }
+  to {
+    opacity: 1;
+    transform: none;
   }
 }
 @keyframes title-in {

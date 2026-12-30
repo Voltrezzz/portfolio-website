@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { faGithub, faLinkedinIn } from "@fortawesome/free-brands-svg-icons";
 import { profile } from "./data/profile";
@@ -27,17 +28,20 @@ function Socials() {
 }
 
 export function Hero() {
+  const [portraitLoaded, setPortraitLoaded] = useState(false);
   const [first, ...rest] = profile.name.split(" ");
   return (
     <section id="home" aria-labelledby="name">
       <picture className="portrait">
         <source media="(max-width: 740px)" srcSet="portrait-small.webp" />
         <img
+          className={portraitLoaded ? "portrait-loaded" : undefined}
           src="portrait.webp"
           width="1122"
           height="1402"
           alt=""
           fetchPriority="high"
+          onLoad={() => setPortraitLoaded(true)}
         />
       </picture>
       <div className="hero-copy">
